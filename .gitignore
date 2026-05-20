@@ -1,0 +1,35 @@
+# 環境變數
+.env
+
+
+# Google API 憑證
+credentials.json
+dcbot-*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+myenv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+role.py
+dcBotUI.md
